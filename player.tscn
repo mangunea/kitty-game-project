@@ -1,6 +1,7 @@
-[gd_scene load_steps=53 format=3 uid="uid://006bttlxs8ll"]
+[gd_scene load_steps=54 format=3 uid="uid://006bttlxs8ll"]
 
 [ext_resource type="Texture2D" uid="uid://cclvdooaomm1w" path="res://icons/character/characters.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://cjdq8xapwqop6" path="res://scripts/Player.cs" id="1_7ahtn"]
 [ext_resource type="Texture2D" uid="uid://bjmjclqxk3ym5" path="res://icons/happy/normal0000.png" id="2_1jxqw"]
 [ext_resource type="Texture2D" uid="uid://cubx0israyuag" path="res://icons/happy/normal0001.png" id="3_dw050"]
 [ext_resource type="Texture2D" uid="uid://0l7jdryqvyi1" path="res://icons/happy/normal0002.png" id="4_b26j0"]
@@ -332,13 +333,14 @@ animations = [{
 radius = 6.0827627
 
 [node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_7ahtn")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 position = Vector2(0, -12)
 sprite_frames = SubResource("SpriteFrames_634y6")
 animation = &"idle"
 autoplay = "idle"
-frame_progress = 0.9444342
+frame_progress = 0.34478456
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(0, -6)
