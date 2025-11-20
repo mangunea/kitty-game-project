@@ -1,4 +1,4 @@
-[gd_scene load_steps=52 format=3 uid="uid://006bttlxs8ll"]
+[gd_scene load_steps=53 format=3 uid="uid://006bttlxs8ll"]
 
 [ext_resource type="Texture2D" uid="uid://cclvdooaomm1w" path="res://icons/character/characters.png" id="1_4flbx"]
 [ext_resource type="Texture2D" uid="uid://bjmjclqxk3ym5" path="res://icons/happy/normal0000.png" id="2_1jxqw"]
@@ -328,10 +328,18 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_5tmop"]
+radius = 6.0827627
+
 [node name="Player" type="CharacterBody2D"]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
-position = Vector2(0, -76)
+position = Vector2(0, -12)
 sprite_frames = SubResource("SpriteFrames_634y6")
-animation = &"walkleft"
-frame_progress = 0.24612823
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.9444342
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -6)
+shape = SubResource("CircleShape2D_5tmop")
