@@ -34,7 +34,7 @@ tile_map_data = PackedByteArray("AAD3/wAAAAACAAEAAAD4/wAAAAACAAEAAAD5/wAAAAADAAE
 tile_set = SubResource("TileSet_fc0e3")
 
 [node name="Player" parent="." instance=ExtResource("1_80nbo")]
-position = Vector2(0, 18)
+position = Vector2(0, 3)
 
 [node name="Camera2D" type="Camera2D" parent="."]
 zoom = Vector2(4, 4)
