@@ -23,7 +23,7 @@ I designed and developed this game to learn a new engine and take a project thro
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/mangunea/kitty-game-project
    ```
 2. Open Godot and click **Import**.
 3. Select the `project.godot` file in the cloned folder.
